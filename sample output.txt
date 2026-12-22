@@ -1,0 +1,275 @@
+sample output 1:
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 1
+
+Enter year: 2026
+Enter month (1-12): 12
+
+      December 2026
+Sun Mon Tue Wed Thu Fri Sat
+          1   2   3   4   5 
+  6   7   8   9  10  11  12 
+ 13  14  15  16  17  18  19 
+ 20  21  22  23  24  25  26 
+ 27  28  29  30  31 
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 2
+
+Enter event name: play
+Recurrence (D = Daily, W = Weekly, M = Monthly): D
+Enter start date (YYYY MM DD): 2026 12 01
+Enter end date (YYYY MM DD): 2027 12 01
+Enter event time (HH MM): 12 00
+Enter duration in minutes: 60
+
+Event added successfully!
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 2
+
+Enter event name: dance
+Recurrence (D = Daily, W = Weekly, M = Monthly): D
+Enter start date (YYYY MM DD): 2025
+01 01
+Enter end date (YYYY MM DD): 2026 01 01
+Enter event time (HH MM): 06 00
+Enter duration in minutes: 60
+
+Event added successfully!
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 2
+
+Enter event name: eat
+Recurrence (D = Daily, W = Weekly, M = Monthly): D
+Enter start date (YYYY MM DD): 2026 12 01
+Enter end date (YYYY MM DD): 2027 05 01
+Enter event time (HH MM): 12 00
+Enter duration in minutes: 60
+
+Event added successfully!
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 3
+
+========== SAVED EVENTS ==========
+
+Event: play
+Frequency: Daily
+Start: 2026-12-01
+End: 2027-12-01
+Time: 12:00
+Duration: 60 minutes
+
+Event: dance
+Frequency: Daily
+Start: 2025-01-01
+End: 2026-01-01
+Time: 06:00
+Duration: 60 minutes
+
+Event: eat
+Frequency: Daily
+Start: 2026-12-01
+End: 2027-05-01
+Time: 12:00
+Duration: 60 minutes
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 4
+
+Enter range start (YYYY MM DD): 2026 12 01
+Enter range end (YYYY MM DD): 2027 12 01
+
+========== CONFLICT REPORT ==========
+
+Conflict detected!
+Event 1: play
+Event 2: eat
+First occurrence: 2026-12-01
+Last occurrence: 2027-05-01
+Overlap: 12:00 to 13:00
+Number of overlapping dates: 152
+
+====================================
+Total conflicting event pairs: 1
+====================================
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 5
+
+Thank you for using the Calendar Engine!
+sample output 2:
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 1
+
+Enter year: 2008
+Enter month (1-12): 09
+
+      September 2008
+Sun Mon Tue Wed Thu Fri Sat
+      1   2   3   4   5   6 
+  7   8   9  10  11  12  13 
+ 14  15  16  17  18  19  20 
+ 21  22  23  24  25  26  27 
+ 28  29  30 
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 2
+
+Enter event name: sleep
+Recurrence (D = Daily, W = Weekly, M = Monthly): D
+Enter start date (YYYY MM DD): 2025 01 01
+Enter end date (YYYY MM DD): 2026 01 01
+Enter event time (HH MM): 10 00
+Enter duration in minutes: 480 
+
+Event added successfully!
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 3
+
+========== SAVED EVENTS ==========
+
+Event: play
+Frequency: Daily
+Start: 2026-12-01
+End: 2027-12-01
+Time: 12:00
+Duration: 60 minutes
+
+Event: dance
+Frequency: Daily
+Start: 2025-01-01
+End: 2026-01-01
+Time: 06:00
+Duration: 60 minutes
+
+Event: eat
+Frequency: Daily
+Start: 2026-12-01
+End: 2027-05-01
+Time: 12:00
+Duration: 60 minutes
+
+Event: sleep
+Frequency: Daily
+Start: 2025-01-01
+End: 2026-01-01
+Time: 10:00
+Duration: 480 minutes
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 4
+
+Enter range start (YYYY MM DD): 2025 01 01
+Enter range end (YYYY MM DD): 2026 01 01
+
+========== CONFLICT REPORT ==========
+
+====================================
+Total conflicting event pairs: 0
+====================================
+No scheduling conflicts found!
+
+====================================
+ CALENDAR & RECURRING EVENT ENGINE
+====================================
+1. Display Calendar
+2. Add Recurring Event
+3. View Saved Events
+4. Detect Event Conflicts
+5. Exit
+
+Enter your choice: 5
+
+Thank you for using the Calendar Engine!
